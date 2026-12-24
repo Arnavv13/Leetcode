@@ -6,12 +6,8 @@ class Solution(object):
         right = len(nums) - 1
 
         while mid <= right:
-
             if nums[mid] == 0:
-                temp = nums[left]
-                nums[left] = nums[mid]
-                nums[mid] = temp
-
+                nums[left], nums[mid] = nums[mid], nums[left]
                 left += 1
                 mid += 1
 
@@ -19,8 +15,7 @@ class Solution(object):
                 mid += 1
 
             else:
-                temp = nums[right]
-                nums[right] = nums[mid]
-                nums[mid] = temp
-
+                nums[mid], nums[right] = nums[right], nums[mid]
                 right -= 1
+
+        return nums
