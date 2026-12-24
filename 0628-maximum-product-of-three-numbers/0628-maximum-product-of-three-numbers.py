@@ -15,6 +15,9 @@ class Solution(object):
         product1 = a * b * c
         product2 = x * y * a
 
-        return max(product1, product2)
+        if(product1>product2):
+            return product1
+        else:
+            return product2
        
         
