@@ -1,19 +1,24 @@
 class Solution(object):
     def isHappy(self, n):
-        seen = set()
+        slow = n
+        fast = n
 
-        while n != 1:
-            if n in seen:
-                return False
+        while True:
+            slow = self.sumSquare(slow)
+            fast = self.sumSquare(fast)
+            fast = self.sumSquare(fast)
 
-            seen.add(n)
-            total = 0
+            if slow == fast:
+                break
 
-            while n > 0:
-                digit = n % 10
-                total += digit * digit
-                n //= 10
+        return slow == 1
 
-            n = total
+    def sumSquare(self, n):
+        total = 0
 
-        return True
+        while n > 0:
+            digit = n % 10
+            total += digit * digit
+            n //= 10
+
+        return total
