@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Arnavv13/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Arnavv13/Leetcode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Arnavv13/Leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Arnavv13/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Arnavv13/Leetcode/tree/master/0202-happy-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/Arnavv13/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/Arnavv13/Leetcode/tree/master/0904-fruit-into-baskets) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Arnavv13/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Arnavv13/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Sliding Window
 |  |
@@ -38,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Arnavv13/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/Arnavv13/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Arnavv13/Leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Arnavv13/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Arnavv13/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Binary Search
 |  |
@@ -102,4 +105,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Arnavv13/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Arnavv13/Leetcode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Arnavv13/Leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Arnavv13/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
