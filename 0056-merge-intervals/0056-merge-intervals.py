@@ -4,20 +4,23 @@ class Solution :
 
         result = []
 
-        for interval in intervals:
+        first = intervals[0]
 
-            if len(result) == 0:
-                result.append(interval)
+        for i in range(1, len(intervals)):
+
+            second = intervals[i]
+
+            first_end = first[1]
+            second_start = second[0]
+            second_end = second[1]
+
+            if first_end >= second_start:
+                first[1] = max(first_end, second_end)
 
             else:
-                first_end = result[len(result) - 1][1]
-                second_start = interval[0]
-                second_end = interval[1]
+                result.append(first)
+                first = second
 
-                if first_end >= second_start:
-                    result[len(result) - 1][1] = max(first_end, second_end)
-
-                else:
-                    result.append(interval)
+        result.append(first)
 
         return result
